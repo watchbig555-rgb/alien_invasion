@@ -18,7 +18,7 @@ class AlienInvasion:
 		self.bullets = pygame.sprite.Group()
 		#写标题
 		pygame.display.set_caption("Alien Invasion")
-
+		pygame.display.set_caption('aaaa')
 
 	def run_game(self):
 		"""开始主循环"""
